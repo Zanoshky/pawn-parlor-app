@@ -17,10 +17,12 @@ This repo is the public home for Pawn Parlor users. It has the user guide, bug r
 
 ## What it is
 
-Pawn Parlor is a table full of classic board and card games. Pick a game. Sit down against a bot, or invite a friend. The app is a Trusted Web Activity of [games.zanoski.com](https://games.zanoski.com), so it runs on Chrome.
+Pawn Parlor is a table full of classic board and card games. Pick a game. Sit down against a bot, or invite a friend.
+
+The app is a Trusted Web Activity of [games.zanoski.com](https://games.zanoski.com). It runs on Chrome.
 
 - These are free: all 66 games against bots, the daily challenge, live games, leaderboards and replays.
-- Online play against people needs the Pawn Parlor Online subscription. Online play has lobbies, invites by link or QR, ranked games and chat. The subscription costs 0.99 a month. You can buy it only inside the Android app, through Google Play.
+- Online play against people needs the Pawn Parlor Online subscription. Online play has lobbies, invites by link or QR, ranked games and chat. The subscription costs 0.99 a month. Buy it only in the Android app, through Google Play.
 - The website stays free in a browser. It does not sell anything.
 
 ## Quick start
@@ -35,7 +37,7 @@ Pawn Parlor is a table full of classic board and card games. Pick a game. Sit do
 | --- | --- |
 | [Guide](https://zanoshky.github.io/pawn-parlor-app/guide.html) | Each topic from A to Z, in order |
 | [Cookbook](https://zanoshky.github.io/pawn-parlor-app/cookbook.html) | Short recipes. Each recipe has a few taps |
-| [Runbook](https://zanoshky.github.io/pawn-parlor-app/runbook.html) | Symptom, why, fix: subscription, cancel, refund, URL bar, offline |
+| [Runbook](https://zanoshky.github.io/pawn-parlor-app/runbook.html) | Symptom, cause and fix. Topics: subscription, cancel, refund, URL bar, offline |
 | [FAQ](https://zanoshky.github.io/pawn-parlor-app/faq.html) | Quick answers |
 | [Report a bug](https://zanoshky.github.io/pawn-parlor-app/report.html) | What to include in a good report |
 
@@ -45,10 +47,10 @@ The guide source is plain HTML in [docs](docs).
 
 1. Search the [open issues](https://github.com/Zanoshky/pawn-parlor-app/issues) first. If your issue is there, add a thumbs up or a comment.
 2. If your issue is not there, open a [bug report](https://github.com/Zanoshky/pawn-parlor-app/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/pawn-parlor-app/issues/new?template=feature_request.yml).
-3. Add your app version, phone model, Android version and Chrome version. Add a screenshot if you can. Crop out anything private first. Issues are public.
+3. Add your app version, phone model, Android version and Chrome version. Add a screenshot if you can. Issues are public, so crop out anything private first.
 
 If you have no GitHub account, write to support@zanoski.com.
 
 ## License
 
-The [CC BY 4.0](LICENSE) license covers the guide text and images in this repo. The Pawn Parlor app itself is proprietary. This license does not cover it.
+The [CC BY 4.0](LICENSE) license covers the guide text and images in this repo. The Pawn Parlor app itself is proprietary. The license does not cover it.
